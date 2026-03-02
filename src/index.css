@@ -1,0 +1,17 @@
+
+a {
+  color: rgba(0, 0, 0, 0.9);
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
