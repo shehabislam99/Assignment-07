@@ -1,22 +1,114 @@
-1.What is JSX, and why is it used?
-Ans:JXS Looks like HTML but not.Its more readable and expressive.Its write UI and logic together.Its compiled regular JavaScript using tools like Babel.
+# Customer Support Ticket System
+A lightweight React app to track customer tickets from open to in-progress to resolved.
 
-2.What is the difference between State and Props?
-Ans:State:
-(i)Its managed by component.
-(ii)Use case for dynamic data that changes inside the component.
-Props:
-(i)Its passed to parent to child.
-(ii)Use case for configuration or input from parent.
 
-3.What is the useState hook, and how does it work?
-Ans:useState hook is a term of react its let you state to function component.When the state changes using state variable and react re-renders the component with the new value.
+## About the Project
+This project is a frontend ticket management interface for customer support workflows. It helps teams visualize tickets, move work into progress, complete tasks, and review resolved items with simple status tracking.
 
-4.How can you share state between components in React?
-Ans:Several ways of share state between components in React,
-(i)Context API:Used for global state sharing (like theme, user, etc.) without prop drilling.
-(ii)Custom Hooks: Use it to extract and share stateful logic, including state and side effects, across multiple components.
-(iii)State management libraries:For large-scale, complex applications, dedicated state management libraries offer more advanced features and structure.e.g-redux,zustand,recoil etc.
+---
 
-5.How is event handling done in React?
-Ans:It's similar to plain HTML but with some key syntac and functional differences.In React, event handling is done by passing a function as a prop to a built-in JSX element.
+## Project Overview
+- Objective: Provide a simple and responsive dashboard for handling support tickets.
+- Ticket source: Static local dataset (`src/data/tickets.js`) with 10 sample tickets.
+- Core tracking metrics:
+  - In Progress count (live, based on selected active tasks)
+  - Resolved count (increments when tasks are completed)
+- UI includes a clean ticket board, task status panel, and toast feedback for actions.
+
+You can add screenshots or a UI preview image here later.
+
+---
+
+## Key Features
+- Ticket list with status, priority, customer name, and created date
+- One-click move to "In Progress" from customer ticket cards
+- Task completion flow with automatic resolved count updates
+- Resolved task list with optional removal
+- Real-time toast notifications for important actions
+- Responsive layout for desktop and mobile screens
+
+---
+
+## Tech Stack
+**Frontend:** React 19 - Vite - CSS  
+**UI & Icons:** Tailwind CSS (browser build) - DaisyUI (CDN) - Lucide React - Font Awesome (CDN)  
+**Notifications:** React Toastify  
+**Tools:** ESLint - npm - Git - VS Code
+
+---
+
+## Dependencies
+Major dependencies used in this project:
+
+```json
+{
+  "react": "^19.1.1",
+  "react-dom": "^19.1.1",
+  "lucide-react": "^0.545.0",
+  "react-toastify": "^11.0.5",
+  "vite": "^7.1.7"
+}
+```
+
+---
+
+## Installation & Setup
+1. Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/your-username/Customer-Support-ticket-system.git
+cd Customer-Support-ticket-system
+npm install
+```
+
+2. Start the development server:
+
+```bash
+npm run dev
+```
+
+3. Build for production:
+
+```bash
+npm run build
+```
+
+4. Preview the production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## Folder Structure
+
+```plaintext
+Customer-Support-ticket-system/
+|
+|- public/
+|- src/
+|  |- assets/
+|  |- components/
+|  |- data/
+|  |- App.jsx
+|  |- App.css
+|  |- index.css
+|  |- main.jsx
+|- index.html
+|- package.json
+|- vite.config.js
+```
+
+---
+
+## License
+No license file is currently defined in this repository.  
+If you plan to open-source this project, add a `LICENSE` file (for example, MIT).
+
+---
+
+## Contact
+**Live URL:** Not deployed yet  
+**Email:** shihabkhanahab@gmail.com 
+**Portfolio:** https://yourportfolio.com
