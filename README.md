@@ -50,7 +50,6 @@ Major dependencies used in this project:
 }
 ```
 
----
 
 ## Installation & Setup
 1. Clone the repository and install dependencies:
